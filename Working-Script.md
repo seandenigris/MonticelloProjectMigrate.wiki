@@ -1,3 +1,4 @@
+```smalltalk
 "Evaluate step by step and check alternate choices in several spots"
 	projectName := 'Money'.
 	safeProjectName := projectName copyWithout: Character space.
@@ -24,3 +25,4 @@
 		versionFilenames: files;
 		destination: destination.
 	m executeGit
+```
